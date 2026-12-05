@@ -21,16 +21,16 @@ From the repository root, edit `daily-exercises/day-26/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Fictional activity and own element IDs: TODO
-- Why read the current `.value` inside the handler? TODO
-- Trace using your own names: `submit → preventDefault → trim → decision → textContent`: TODO
-- One issue/repair/retest, or honest no-issue finding: TODO
+- Fictional activity and own element IDs: activity is making forms in code, ids are #name and #feedback
+- Why read the current `.value` inside the handler? because the value is only made when the submit button is pressed, which causes the function to run.
+- Trace using your own names: `submit → preventDefault → trim → decision → textContent`: using my own name leads to the string "Hello, Andew!" being shown as the feedback.
+- One issue/repair/retest, or honest no-issue finding: no issues to be found
 
 ## Ready for review
 
-- [ ] Required behavior works in this day's own page.
-- [ ] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
-- [ ] These explanations match your own element/function names and data.
-- [ ] Intended changes are committed, pushed, and visible in your public repository.
+- [x] Required behavior works in this day's own page.
+- [x] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
+- [x] These explanations match your own element/function names and data.
+- [x] Intended changes are committed, pushed, and visible in your public repository.
 
 [Back to root README](../../README.md). Submit only the root public repository URL to Moodle Assignment 1; do not submit a day-folder or live URL. Submit the same root URL separately to Assignment 2. See the complete assignment in the Week 6 student pack for the rubric.
