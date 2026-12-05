@@ -3,18 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Day 26 — incomplete starter</title>
+    <title>Day 26 — Making Forms In Code</title>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
-    <header><h1>Day 26 — TODO: your own title</h1></header>
+    <header><h1>Day 26 — Making Forms In Code</h1></header>
     <main>
-      <p>
-        Incomplete starter. Follow this folder's README and complete its test
-        record.
+      <p id="form-description">
+        Today we are going to build a form in code. The form will have a text
+        input, a select dropdown, and a submit button. When the user submits the
+        form, we will display the submitted values below the form.
       </p>
-      <!-- TODO: build the required semantic content and accessible controls/results. -->
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" />
+        <button type="submit">Submit</button>
+      </form>
+      <p id="feedback" aria-live="polite"></p>
     </main>
     <footer>
       <p><a href="../index.html">Back to daily exercises</a></p>
