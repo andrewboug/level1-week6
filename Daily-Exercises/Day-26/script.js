@@ -4,7 +4,7 @@ const input = document.querySelector("#name");
 const feedback = document.querySelector("#feedback");
 
 // TODO: register a submit listener on the form, not only a click listener.
-form.addEventListener("submit", function (event) {
+function handleWelcomeSubmit(event) {
   event.preventDefault(); // TODO: prevent default submission
 
   // TODO: read and trim the current input value.
@@ -17,4 +17,6 @@ form.addEventListener("submit", function (event) {
   } else {
     feedback.textContent = `Hello, ${inputValue}!`;
   }
-});
+}
+
+form.addEventListener("submit", handleWelcomeSubmit);
