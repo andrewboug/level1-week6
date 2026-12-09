@@ -15,7 +15,7 @@ function handleWelcomeSubmit(event) {
   if (inputValue === "") {
     feedback.textContent = "Please enter your name.";
   } else {
-    feedback.textContent = `Hello, ${inputValue}!`;
+    feedback.textContent = "Hello, " + inputValue + "!";
   }
 }
 
