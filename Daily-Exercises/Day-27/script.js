@@ -13,14 +13,15 @@ const resultStatus = document.querySelector("#result-status");
 // TODO: define renderTitles(items), clearing before a for...of loop.
 function renderTitles(items) {
   activityList.replaceChildren();
+
+  // TODO: create each list item, set textContent, append it, and update the count.
   for (const item of items) {
     const listItem = document.createElement("li");
     listItem.textContent = item;
     activityList.append(listItem);
   }
-  resultStatus.textContent = `There are ${items.length} activities.`;
+  resultStatus.textContent = items.length + " activities displayed.";
 }
-// TODO: create each list item, set textContent, append it, and update the count.
-renderTitles(activities);
-renderTitles(activities);
 // TODO: render and check a repeated render. No completed answer is supplied.
+renderTitles(activities);
+renderTitles(activities);
