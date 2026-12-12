@@ -1,23 +1,42 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Day 29 — incomplete starter</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Community Learning Hub</title>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
-    <header><h1>Day 29 — TODO: your own title</h1></header>
-    <main>
+    <header class="page-header">
+      <p class="eyebrow">Day 29 - Let's Search!</p>
+      <h1>Find a beginner activity</h1>
       <p>
-        Incomplete starter. Follow this folder's README and complete its test
-        record.
+        Search this fictional collection without changing the original data.
       </p>
-      <!-- TODO: build the required semantic content and accessible controls/results. -->
+    </header>
+    <main>
+      <div class="card" aria-labelledby="finder-title">
+        <h2 id="finder-title">Search by activity title</h2>
+        <form id="search-form">
+          <label for="search-input">Title contains</label>
+          <input
+            id="search-input"
+            type="search"
+            autocomplete="off"
+            aria-describedby="search-help"
+          />
+          <button type="submit">Search</button>
+        </form>
+        <p id="search-help">Leave the search empty to show every activity.</p>
+        <p id="result-status" aria-live="polite"></p>
+        <ul id="activity-list"></ul>
+      </div>
     </main>
     <footer>
-      <p><a href="../index.html">Back to daily exercises</a></p>
+      <p>
+        All activities, names and locations are fictional classroom content.
+      </p>
     </footer>
   </body>
 </html>
