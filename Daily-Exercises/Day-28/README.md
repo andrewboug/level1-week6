@@ -21,18 +21,22 @@ From the repository root, edit `daily-exercises/day-26/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Your object shape and three fictional records: TODO
-- Explain `activities[0]` versus `activities[0].title` using your values: TODO
-- Your render function and selected container/status IDs: TODO
-- Why clear before looping? TODO
-- Actual repeat/empty-array test and how you restored initial display: TODO
-- Issue/repair/retest or honest no-issue finding: TODO
+- Your object shape and three fictional records: my object shape is an array with 3 values being title, topic, and minutes.
+- Explain `activities[0]` versus `activities[0].title` using your values: activies[0] = `title: "Reading circle", topic: "Stories", minutes: 45`; activites[0].title = reading circle
+- Your render function and selected container/status IDs: function renderActivities(items) {
+- activityList.replaceChildren();
+
+}
+
+- Why clear before looping? so that there arent more list items every time submit is hit.
+- Actual repeat/empty-array test and how you restored initial display: initial display restored with empty string.
+- Issue/repair/retest or honest no-issue finding: no issues found
 
 ## Ready for review
 
-- [ ] Required behavior works in this day's own page.
-- [ ] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
-- [ ] These explanations match your own element/function names and data.
-- [ ] Intended changes are committed, pushed, and visible in your public repository.
+- [x] Required behavior works in this day's own page.
+- [x] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
+- [x] These explanations match your own element/function names and data.
+- [x] Intended changes are committed, pushed, and visible in your public repository.
 
 [Back to root README](../../README.md). Submit only the root public repository URL to Moodle Assignment 1; do not submit a day-folder or live URL. Submit the same root URL separately to Assignment 2. See the complete assignment in the Week 6 student pack for the rubric.
