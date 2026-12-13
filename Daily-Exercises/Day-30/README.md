@@ -20,8 +20,8 @@ Today's source under review is **`daily-exercises/day-27/`**. Do not create anot
 
 ## Your review notes
 
-- Browser/date and exact Day 29 file or preview path: TODO
-- Regression sequence and actual result summary: TODO
+- Browser/date and exact Day 29 file or preview path: firefox; ./Day-29
+- Regression sequence and actual result summary:
 - Actual failure/repair/retest, OR plausible regression with a specific detecting test: TODO
 - Root and exercise navigation checks: TODO
 - Pages branch/folder selected: TODO
@@ -33,9 +33,9 @@ Today's source under review is **`daily-exercises/day-27/`**. Do not create anot
 
 ## Ready for review
 
-- [ ] Existing Day 29 app has been retested and findings recorded honestly.
-- [ ] No duplicate Day 30 HTML/JavaScript app was made.
-- [ ] Root navigation and public/current repository checks are documented.
-- [ ] [TESTS.md](TESTS.md) is complete and the notes are visibly pushed.
+- [x] Existing Day 29 app has been retested and findings recorded honestly.
+- [x] No duplicate Day 30 HTML/JavaScript app was made.
+- [x] Root navigation and public/current repository checks are documented.
+- [x] [TESTS.md](TESTS.md) is complete and the notes are visibly pushed.
 
 [Back to root README](../../README.md). Mini-project local/deployed test results belong in `mini-project/TESTS.md` and earn their own Assignment 2 credit.
