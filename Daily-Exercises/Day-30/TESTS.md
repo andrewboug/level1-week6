@@ -6,7 +6,7 @@ Review the existing Day 29 app. These are regression/workflow observations; Assi
 
 **Date:** 12/13/26
 
-**Page/path tested:** single
+**Page/path tested:** all pages
 
 Run the page in a browser. Replace every “Not yet tested” with what you actually observed and a result such as pass, fail, or fixed/retested. The expected column is a target, not proof. If you fix something, name the source file, the change, and the observed retest. Do not claim a pass before running the check.
 
@@ -23,3 +23,5 @@ Run the page in a browser. Replace every “Not yet tested” with what you actu
 ## One finding
 
 TODO: Describe one real issue and repair/retest. If no issue was found, state that honestly and explain which check gave you confidence. Leave unresolved issues visible rather than inventing results.
+
+no issues, open the link in an open browser gave me confidence
