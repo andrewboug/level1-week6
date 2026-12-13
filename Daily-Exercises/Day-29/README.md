@@ -21,18 +21,18 @@ From the repository root, edit `daily-exercises/day-27/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Your fictional collection and useful test queries (one/multiple/zero): TODO
-- Explain findActivities parameters, returned value, and why the result is a new array: TODO
-- Trace a real query from form value to matching collection to visible rows: TODO
-- Explain the separate search/render responsibilities: TODO
-- What confirms the source array still has its original three objects? TODO
-- Issue/repair/retest or honest no-issue finding: TODO
+- Your fictional collection and useful test queries (one/multiple/zero): Reading circle — Stories, 45 minutes, Drawing studio — Art, 60 minutes, Garden club — Nature, 30 minutes; useful test queries include letter e brings up 2, letter a brings up all three, and the word hi brings up zero.
+- Explain findActivities parameters, returned value, and why the result is a new array: the params are items and query; items are the activities and queries are the search input. the new array is resulted from const matches = [].
+- Trace a real query from form value to matching collection to visible rows:
+- Explain the separate search/render responsibilities: findActivities is the search function, renderActivities is the rendering function.
+- What confirms the source array still has its original three objects? inputing an empty string in the search bar.
+- Issue/repair/retest or honest no-issue finding: no issues
 
 ## Ready for review
 
-- [ ] Required behavior works in this day's own page.
-- [ ] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
-- [ ] These explanations match your own element/function names and data.
-- [ ] Intended changes are committed, pushed, and visible in your public repository.
+- [x] Required behavior works in this day's own page.
+- [x] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
+- [x] These explanations match your own element/function names and data.
+- [x] Intended changes are committed, pushed, and visible in your public repository.
 
 [Back to root README](../../README.md). Submit only the root public repository URL to Moodle Assignment 1; do not submit a day-folder or live URL. Submit the same root URL separately to Assignment 2. See the complete assignment in the Week 6 student pack for the rubric.
