@@ -4,9 +4,9 @@ This starter is intentionally incomplete. Replace TODOs with your own work and a
 
 **Due:** Sunday, December 6, 2026, 10:59 p.m. CST (America/Tegucigalpa).
 
-**Student repository:** TODO: `https://github.com/YOUR-USERNAME/level1-week6`
+**Student repository:** TODO: [github.com/andrewboug/level1-week6](https://github.com/andrewboug/level1-week6)
 
-**Live mini-project:** TODO: `https://YOUR-USERNAME.github.io/level1-week6/mini-project/`
+**Live mini-project:** [andrewboug.github.io/level1-week6](https://andrewboug.github.io/level1-week6/)
 
 ## Start here
 
