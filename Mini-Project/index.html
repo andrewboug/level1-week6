@@ -3,21 +3,35 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Workshop finder — incomplete starter</title>
+    <title>The Country Club!</title>
     <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
   </head>
   <body>
-    <header><h1>TODO: your fictional workshop finder</h1></header>
+    <header>
+      <p class="eyebrow">The Country Club!</p>
+      <h1>Choose an Activity</h1>
+    </header>
     <main>
-      <p>
-        Incomplete starter. Follow this folder's README to plan, build, test,
-        and publish your own app.
-      </p>
-      <!-- TODO: labeled search form, result container, polite status, and useful instructions. -->
+      <div class="card" aria-labelledby="finder-title">
+        <h2 id="finder-title">Search by activity title</h2>
+        <form id="search-form">
+          <label for="search-input">Title contains</label>
+          <input
+            id="search-input"
+            type="search"
+            autocomplete="off"
+            aria-describedby="search-help"
+          />
+          <button type="submit">Search</button>
+        </form>
+        <p id="search-help">Leave the search empty to show every activity.</p>
+        <p id="result-status" aria-live="polite"></p>
+        <ul id="activity-list"></ul>
+      </div>
     </main>
     <footer>
       <p><a href="../index.html">Back to Week 6</a></p>
     </footer>
   </body>
+  <script src="script.js" defer></script>
 </html>

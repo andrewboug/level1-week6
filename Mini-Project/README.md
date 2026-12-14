@@ -8,12 +8,12 @@ This is an independent app inside the same public `level1-week6` repository as y
 
 ## 1. Plan your app
 
-- Theme and intended visitor: TODO
-- User story (“As a ..., I want ..., so that ...”): TODO
-- At least five observable acceptance criteria including initial display, matching, no match, reset, and keyboard use: TODO
-- Three original fictional workshop objects: TODO
-- Shared property names: `title` plus at least two useful properties you choose (for example `topic` and numeric `minutes`): TODO
-- Planned exact queries for one match, multiple matches, and no match: TODO
+- Theme and intended visitor: country club that wants its visitors to sort through acrivities
+- User story (“As a ..., I want ..., so that ...”): as a country club owner, I want users to be able to sort through activities we offer so that they can match titles and peruse what interests them.
+- At least five observable acceptance criteria including initial display, matching, no match, reset, and keyboard use: will do in app
+- Three original fictional workshop objects: will do in app
+- Shared property names: `title` plus at least two useful properties you choose (for example `topic` and numeric `minutes`): will do in app
+- Planned exact queries for one match, multiple matches, and no match: will do in app
 
 Choose titles so a meaningful fragment can match at least two. Display each title and both useful properties. Keep the original array as the complete collection throughout searching. Do not collect real names, contact details, or other private information.
 
@@ -39,11 +39,11 @@ Edit `mini-project/index.html`, `style.css`, and `script.js` from the repository
 
 Complete the local table in [TESTS.md](TESTS.md) with actual observations: initial all, one/multiple/no matches, mixed case, surrounding spaces, blank and whitespace reset, repeated renders, original data preserved, labels, keyboard/focus, polite status, both widths, and no unexpected Console errors. Record the exact queries and any repair/retest. Never mark an unrun check as passed.
 
-- Your actual function/element names: TODO
-- Explain your object shape and displayed properties: TODO
-- Trace one real query from form value to returned array to rows/status: TODO
-- Explain why search returns data and render changes the DOM: TODO
-- Local finding/repair or honest no-issue finding: TODO
+- Your actual function/element names: findActivities, renderActivities, handleSearchSubmit.
+- Explain your object shape and displayed properties: object shape is an array of 3 objects with a title, topic, and minutes properties.
+- Trace one real query from form value to returned array to rows/status: search lessons, return 2 results array and activities found: 2
+- Explain why search returns data and render changes the DOM: when you search it feeds that query to the handleSearchSubmit function, which findActivities and renderActivities follow.
+- Local finding/repair or honest no-issue finding: no-issue
 
 ## 5. Publish your app
 
