@@ -53,23 +53,23 @@ Complete the local table in [TESTS.md](TESTS.md) with actual observations: initi
 4. Complete the separate **deployed** table in TESTS.md at the live URL. Repeat the required behavior/keyboard/layout/Console checks there; local passes are not proof of a successful deployment.
 5. Write the actual live URL here and in the root README. Record which source-code commit the tested deployment used. Commit/push the test notes and check the latest Pages status/site. Documentation may add a later commit; identify the source tested and retest if code changes.
 
-- Root public repository URL: TODO
-- Actual live mini-project URL: TODO
-- Verified Pages branch/folder: TODO
-- Tested source-code commit hash/URL: TODO
-- Deployed browser/date: TODO
-- Deployed findings and any repair/retest: TODO
-- Final documentation pushed and latest Pages status/site checked: TODO
-- Remaining issue or “no known remaining issue”: TODO
+- Root public repository URL: [andrewboug.github.io/level1-week6/index.html](https://andrewboug.github.io/level1-week6/index.html)
+- Actual live mini-project URL: [andrewboug.github.io/level1-week6/Mini-Project/index.html](https://andrewboug.github.io/level1-week6/Mini-Project/index.html)
+- Verified Pages branch/folder: [andrewboug.github.io/level1-week6/index.html](https://andrewboug.github.io/level1-week6/index.html)
+- Tested source-code commit hash/URL: i'm not sure what this means
+- Deployed browser/date: firefox 12/13/26
+- Deployed findings and any repair/retest: no issue
+- Final documentation pushed and latest Pages status/site checked: checked index of mini project
+- Remaining issue or “no known remaining issue”: no issues known
 
 ## 6. Readiness and Moodle submission
 
-- [ ] Own theme/user story/criteria and three useful records are documented.
-- [ ] Functions, form, safe rendering, all search states, and original data preservation work.
-- [ ] Local and deployed tables contain real observations for all required checks.
-- [ ] Labels, keyboard focus, polite status, and both widths are checked.
-- [ ] Root landing navigation works, live URL is recorded, and latest source/notes are public on GitHub.
-- [ ] No TODO in submitted app/notes is masquerading as completed work.
+- [x] Own theme/user story/criteria and three useful records are documented.
+- [x] Functions, form, safe rendering, all search states, and original data preservation work.
+- [x] Local and deployed tables contain real observations for all required checks.
+- [x] Labels, keyboard focus, polite status, and both widths are checked.
+- [x] Root landing navigation works, live URL is recorded, and latest source/notes are public on GitHub.
+- [x] No TODO in submitted app/notes is masquerading as completed work.
 
 Open the root repository URL signed out/private to verify public access. Paste **only that root repository URL** into Moodle Assignment 2, and the **same URL separately** into Assignment 1. Finish the final submission action and check both entries show submitted. Do not paste a live/folder/profile URL or upload files/ZIPs/screenshots. Live URL and evidence stay in the repository.
 
