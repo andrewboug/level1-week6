@@ -21,15 +21,15 @@ Today's source under review is **`daily-exercises/day-27/`**. Do not create anot
 ## Your review notes
 
 - Browser/date and exact Day 29 file or preview path: firefox; ./Day-29
-- Regression sequence and actual result summary:
-- Actual failure/repair/retest, OR plausible regression with a specific detecting test: TODO
-- Root and exercise navigation checks: TODO
-- Pages branch/folder selected: TODO
-- Commands or GitHub UI used to inspect/commit/push: TODO
-- Remote source commit hash/URL actually verified: TODO
-- What confirms the GitHub files match your intended saved work? TODO
-- Signed-out public repository check: TODO
-- Remaining issue/next step, or “no known remaining issue”: TODO
+- Regression sequence and actual result summary: i dont know what a regression sequence is.
+- Actual failure/repair/retest, OR plausible regression with a specific detecting test: none
+- Root and exercise navigation checks: all nav links work
+- Pages branch/folder selected: all pages
+- Commands or GitHub UI used to inspect/commit/push: git status, git commit, git push.
+- Remote source commit hash/URL actually verified: yes
+- What confirms the GitHub files match your intended saved work?: it shows up on the deployed page
+- Signed-out public repository check: works
+- Remaining issue/next step, or “no known remaining issue”: no known issues
 
 ## Ready for review
 
