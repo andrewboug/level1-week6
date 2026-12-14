@@ -1,3 +1,49 @@
-/* TODO: give your own workshop finder a readable responsive layout. */
-/* TODO: visibly style keyboard focus; keep labels and status readable. */
-/* Check 320 px and 1280 px; do not hide overflow to conceal layout problems. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: blue;
+  color: orange;
+  text-align: center;
+}
+
+.card {
+  border: 5px solid orange;
+  border-radius: 5px;
+  padding: 20px;
+  margin: 50px;
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 30px;
+  text-align: center;
+  text-decoration: underline;
+}
+
+h1 {
+  font-size: 50px;
+  text-align: center;
+}
+
+#finder-title {
+  font-size: 30px;
+  text-align: center;
+  text-decoration: underline;
+}
+
+#activity-list {
+  list-style-type: none;
+  padding: 5px;
+  margin: 10px;
+}
+
+a {
+  font-size: 20px;
+  color: orange;
+  text-align: center;
+}
