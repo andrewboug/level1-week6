@@ -47,3 +47,16 @@ a {
   color: orange;
   text-align: center;
 }
+
+#search-help {
+  font-size: 20px;
+  text-align: center;
+  margin: 15px;
+  padding-bottom: 15px;
+}
+
+label {
+  font-size: 20px;
+  padding: 5px;
+  margin: 10px;
+}
