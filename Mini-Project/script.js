@@ -7,7 +7,7 @@ const resultStatus = document.querySelector("#result-status");
 const activities = [
   { title: "Canoe Lessons", topic: "Outdoors", minutes: 60 },
   { title: "Archery Class", topic: "Sports", minutes: 45 },
-  { title: "Whittling Lessons", topic: "Crafts", minutes: 35 },
+  { title: "Whittling Lessons", topic: "Crafts", minutes: 35, workshop: true },
 ];
 
 // TODO: define a reusable function returning a NEW array of normalized title matches.
@@ -40,10 +40,9 @@ function renderActivities(items) {
       activity.topic +
       ", " +
       activity.minutes +
-      " minutes";
+      " minutes ";
     activityList.append(listItem);
   }
-
   // TODO: update accurate polite status/no-match feedback; keep keyboard focus usable.
   resultStatus.textContent = "Activities found: " + items.length;
 }
